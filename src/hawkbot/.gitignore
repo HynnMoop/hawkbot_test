@@ -1,0 +1,28 @@
+# === Build artifacts (workspace root only) ===
+/build/
+/install/
+/log/
+__pycache__/
+*.pyc
+*.egg-info/
+
+# === IDE ===
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === Binary / Large files ===
+*.so
+*.so.bak
+*.dat
+*.bag
+
+# === Cloned dependencies (install.sh handles these) ===
+src/ydlidar_ros2_driver/
+src/imu_tools/
